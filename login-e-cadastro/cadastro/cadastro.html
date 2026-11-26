@@ -1,8 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+</style>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="cadastro.css">
   <title>Document</title>
 </head>
 
@@ -14,26 +18,26 @@
   </header>
 
   <main>
-
-    <section class="primeira-caixa">
+    <section class="home">
+    <div class="primeira-caixa">
       <div class="logo">
         <img src="../../img/logo.png" alt="">
-        <h2 class="marca">Avas<span>tos</span></h2>
+        <h2 class="marca">Avas<span class="span-ciano">tos</span></h2>
       </div>
       <div class="infos">
-        <p>CUIDADO COMEÇA COM ACESSO</p>
-        <h1>Mais perto de uma vida <span> saudável.</span></h1>
+        <p class="span-ciano">CUIDADO COMEÇA COM ACESSO</p>
+        <h1>Mais perto de uma vida <span class="span-ciano"> saudável</span>.</h1>
         <p>Crie seu acesso para organizar seus agendamentos e acompanhar seus atendimentos.</p>
         <p class="p-abaixo">SAÚDE ACESSÍVEL • CUIDADO CONTÍNUO</p>
       </div>
-    </section>
+    </div>
     <br><br>
 
-    <section class="segunda-caixa">
+    <div class="segunda-caixa">
       <div>
-        <p>NOVO POR AQUI?</p>
-        <h2>Crie sua conta.</h2>
-        <p>Preencha seus dados para começar.</p>
+        <p id="novo-aqui" class="span-ciano">NOVO POR AQUI?</p>
+        <h2 class="crie-conta">Crie sua conta.</h2>
+        <p id="Preencha-dados" class="span-cinza">Preencha seus dados para começar.</p>
         <div class="inputs">
           <div class="nome">
             <label for="idnome">Nome completo</label>
@@ -55,25 +59,25 @@
             <label for="idsenha">Senha</label>
             <input type="password" id="idsenha" placeholder="Mínimo 6 caracteres">
           </div>
-          <div>
+          <div class="termos">
             <input type="checkbox">
-            <label for="idcheck">Li e concordo com os termos de uso.</label>
+            <label class="termo-des" for="idcheck">Li e concordo com os termos de uso.</label>
           </div>
           <div class="btn">
-            <button btn-azul>Criar cadastro</button>
+            <button class="btn-azul">Criar cadastro</button>
           </div>
           <div class="cadastro">
-            <p>Já tem cadastro? <span>Entrar na conta</span></p>
+            <p>Já tem cadastro? <span class="span-ciano"><a class="span-entrar-conta" href="http://">Entrar na conta</a></span></p>
           </div>
         </div>
       </div>
-    </section>
-
+    </div>
+</section>
   </main>
-
+<hr>
   <footer>
     <p class="direitos-reservados">© 2026 Avastos. Todos os direitos reservados</p>
-    <p>Juntos por uma vida melhor.</p>
+    <p class="txt-footer">Juntos por uma vida melhor.</p>
   </footer>
 
 </body>
