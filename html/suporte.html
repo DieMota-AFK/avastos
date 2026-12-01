@@ -1,153 +1,177 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://kit.fontawesome.com/b5b8108e4e.js" crossorigin="anonymous"></script>
+    <script src="https://fontawesome.com" crossorigin="anonymous"></script>
+    <style>
+      @import url('https://googleapis.com');
+    </style>
     <title>Avastos | Suporte</title>
+    <link rel="stylesheet" href="suporte.css">
   </head>
 
   <body>
     <header>
-      <div class="logo">
-        <img src="../img/logo.png" alt="">
-        <h2 class="marca">Avas<span>tos</span></h2>
-      </div>
-
       <nav>
-        <div class="navegacao">
-          <a href="#inicio">Início</a></li>
-          <a href="#servicos">Serviços</a></li>
-          <a href="#suporte">Suporte</a></li>
-          <a href="#agendar">Agendar</a></li>
-          <a href="#consultas">Minhas Consultas</a></li>
+        <div class="logo">
+          <img src="../img/logo.png" alt="Logo Avastos">
+          <h2 class="marca">Avas<span class="span-ciano">tos</span></h2>
         </div>
+
+        <div class="navegacao">
+          <a href="#inicio">Início</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#suporte">Suporte</a>
+          <a href="#agendar">Agendar</a>
+          <a href="#consultas">Minhas Consultas</a>
+        </div>
+
         <div class="botoes-nav">
-          <span class="btn-entrar">Entrar</span>
-          <button class="btn-cadastro">Criar cadastro<i class="fa-duotone fa-thin fa-arrow-up-right"></i></button>
+          <button type="button" class="btn-entrar">Entrar</button>
+          <button type="button" class="btn-cadastro">Criar cadastro <i class="fa-duotone fa-thin fa-arrow-up-right"></i></button>
         </div>
       </nav>
     </header>
-    <hr>
 
     <main>
-
       <section class="superior-do-site">
         <div class="superior">
-          <p>AVASTOS/SERVIÇOS</p>
-          <p>CUIDADO E ORIENTAÇÃO</p>
-
-          <h1>Como podemos ajudar?</h1>
-
-          <p>Encontre respostas sobre cadastro, navegação e compromissos. Este formulário é apenas demonstrativo e não envia mensagens</p>
+          <p class="breadcrumb">AVASTOS / SUPORTE</p>
+          <p class="span-ciano">CENTRAL DE AJUDA</p>
+          <h1 class="span-ciano">Como podemos ajudar?</h1>
+          <p class="descricao">Encontre respostas sobre cadastro, navegação e compromissos. Este formulário é apenas demonstrativo e não envia mensagens.</p>
         </div>
       </section>
 
-      <section class="centro-primeira-caixa">
-        <div class="primeira-caixa">
-          <h2>Envie sua dúvida</h2>
-
-          <img src="../img/icone-de-duvida.png" alt="">
-          <div class="nome">
-            <label for="idname">Seu nome:</label>
-            <input type="name" for="idname" placeholder="Digite seu nome" required></input>
+      <section class="conteudo-principal">
+        <div class="caixa-card primeira-caixa">
+          <div class="titulo-card">
+            <img src="../img/icone-de-duvida.png" alt="Ícone de dúvida">
+            <h2>Envie sua dúvida</h2>
           </div>
-          <br>
 
-          <div class="email">
-            <label for="idemail">Seu nome:</label>
-            <input type="email" for="idemail" placeholder="avastos@gmail.com" required></input>
-          </div>
-          <br>
+          <form action="#">
+            <div class="campo-grupo">
+              <label for="idname">Seu nome</label>
+              <input type="text" id="idname" placeholder="Como podemos chamar você?" required>
+            </div>
 
-          <div class="Assunto">
-            <label for="idassunto"></label>
-            <select name="assunto" id="idassunto">
-              <option>Selecione</option>
-              <option value="Cadastro">Cadastro</option>
-              <option value="Consultas">Consultas</option>
-              <option value="Acessibilidade">Acessibilidade</option>
-              <option value="Outro assunto">Outro assunto</option>
-            </select>
-          </div>
-          <br><br>
+            <div class="campo-grupo">
+              <label for="idemail">E-mail</label>
+              <input type="email" id="idemail" placeholder="Seuemail@exemplo.com" required>
+            </div>
 
-          <div class="mensagem">
-            <label for="idmensagem">Mensagem</label>
-            <textarea name="mensagem" id="idmensagem" placeholder="Escreva sua dúvida..." maxlength="1000"></textarea>
-          </div>
-          <br>
+            <div class="campo-grupo">
+              <label for="idassunto">Assunto</label>
+              <select name="assunto" id="idassunto">
+                <option value="">Selecione</option>
+                <option value="Cadastro">Cadastro</option>
+                <option value="Consultas">Consultas</option>
+                <option value="Acessibilidade">Acessibilidade</option>
+                <option value="Outro assunto">Outro assunto</option>
+              </select>
+            </div>
 
-          <button class="btn-enviar-mensagem">Enviar mensagem<i class="fa-solid fa-arrow-right-long"></i></button>
+            <div class="campo-grupo">
+              <label for="idmensagem">Mensagem</label>
+              <textarea name="mensagem" id="idmensagem" placeholder="Escreva sua dúvida..." maxlength="1000"></textarea>
+            </div>
+
+            <button type="submit" class="btn-enviar-mensagem">
+              Enviar mensagem <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+          </form>
         </div>
-      </section>
 
-      <section class="centro-segunda-caixa">
-        <div class="segunda-caixa">
-          <img src="../img/pesquisa.png" alt="">
-          <h2>Perguntas frequentes</h2>
-          
+        <div class="caixa-card segunda-caixa">
+          <div class="titulo-card">
+            <img src="../img/pesquisa.png" alt="Ícone de pesquisa">
+            <h2>Perguntas frequentes</h2>
+          </div>
+
           <div class="perguntas-frequentes">
-            <details>
+            <details open>
               <summary>Como faço meu cadastro?</summary>
-              <p>Acesse a página Cadastro pelo meu e preencha os campos solicitados.</p>
+              <p>Acesse a página Cadastro pelo menu e preencha os campos solicitados.</p>
             </details>
 
-            <details>
+            <details open>
               <summary>Como vejo meus compromissos?</summary>
               <p>Acesse consultas no menu para visualizar os exemplos demonstrativos.</p>
             </details>
 
-            <details>
+            <details open>
               <summary>Como solicito acessibilidade?</summary>
               <p>Na demonstração, você pode indicar uma necessidade no formulário de cadastro. Em um sistema real, isso precisaria ser tratado por uma equipe responsável.</p>
             </details>
           </div>
 
-          <div class="telefone-icone">
-            <img src="../img/telefone.png" alt="">
+          <div class="card-ligacao">
+            <div class="card-ligacao-topo">
+              <img src="../img/telefone.png" alt="Ícone de telefone">
+              <h3>Atendimento por ligação</h3>
+            </div>
+            <p class="texto-ligacao">Precisa de ajuda? Nossa equipe está disponível para te atender por telefone.</p>
+            
+            <div class="horario-atendimento">
+              <i class="fa-regular fa-clock"></i>
+              <div>
+                <strong>Horário de atendimento</strong>
+                <span>Segunda à sexta-feira das 8h às 19h.</span>
+              </div>
+            </div>
+
+            <button type="button" class="btn-ligar">Ligar agora</button>
+            <button type="button" class="btn-fechar">Fechar</button>
           </div>
-          
         </div>
       </section>
-
     </main>
 
-    <footer>
-      <hr>
+    <footer class="footer">
+      <div class="footer-conteudo">
+        <div class="footer-coluna marca-coluna">
+          <h2 class="logo-footer">
+            <img class="hexagono" src="../img/hexagono.png" alt="Hexágono Avastos">Avastos
+          </h2>
+          <p>Cuidar de você é a nossa certeza.<br>Tecnologia, clínica e pessoas unidas<br>por uma saúde melhor.</p>
+          
+          <div class="footer-redes-socias">
+            <h3>NOS ACOMPANHE</h3>
+            <div class="icones-redes">
+              <a href="#"><img src="../img/nos-acompanhe/instagram.png" alt="Instagram"></a>
+              <a href="#"><img src="../img/nos-acompanhe/email.png" alt="Email"></a>
+              <a href="#"><img src="../img/nos-acompanhe/facebook.png" alt="Facebook"></a>
+              <a href="#"><img src="../img/nos-acompanhe/youtube.png" alt="YouTube"></a>
+            </div>
+          </div>
+        </div>
 
-      <h2><img class="hexagono" src="../img/hexagono.png" alt="">Avastos</h2>
+        <div class="footer-coluna">
+          <h3>Acesso Rápido</h3>
+          <ul>
+            <li><a href="#inicio">Início <i class="fa-solid fa-arrow-right-long"></i></a></li>
+            <li><a href="#servicos">Serviços <i class="fa-solid fa-arrow-right-long"></i></a></li>
+            <li><a href="#consultas">Meus Compromissos <i class="fa-solid fa-arrow-right-long"></i></a></li>
+            <li><a href="#cadastro">Fazer cadastro <i class="fa-solid fa-arrow-right-long"></i></a></li>
+          </ul>
+        </div>
 
-      <p>Cuidar de você é a nossa certeza.<br>Tecnologia, clínica e pessoas unidas<br>por uma saúde melhor</p>
-
-      <ul>
-        <h2>Acesso Rápido</h2>
-        <li>Início<i class="fa-solid fa-arrow-right-long"></i></li>
-        <li>Serviços<i class="fa-solid fa-arrow-right-long"></i></li>
-        <li>Meus Compromissos<i class="fa-solid fa-arrow-right-long"></i></li>
-        <li>Fazer cadastro<i class="fa-solid fa-arrow-right-long"></i></li>
-      </ul>
-
-      <ul>
-        <h2>Suporte</h2>
-        <li>Fale Conosco<i class="fa-solid fa-arrow-right-long"></i></li>
-        <li>Perguntas frequentes<i class="fa-solid fa-arrow-right-long"></i></li>
-        <li>Ajuda<i class="fa-solid fa-arrow-right-long"></i></li>
-      </ul>
-
-      <div class="footer-redes-socias">
-        <h2>NOS ACOMPANHE</h2>
-        <a href="#"><img src="../img/nos-acompanhe/instagram.png" alt=""></a>
-        <a href="#"><img src="../img/nos-acompanhe/email.png" alt=""></a>
-        <a href="#"><img src="../img/nos-acompanhe/facebook.png" alt=""></a>
-        <a href="#"><img src="../img/nos-acompanhe/youtube.png" alt=""></a>
+        <div class="footer-coluna">
+          <h3>Suporte</h3>
+          <ul>
+            <li><a href="#contato">Fale Conosco <i class="fa-solid fa-arrow-right-long"></i></a></li>
+            <li><a href="#faq">Perguntas frequentes <i class="fa-solid fa-arrow-right-long"></i></a></li>
+            <li><a href="#ajuda">Ajuda <i class="fa-solid fa-arrow-right-long"></i></a></li>
+          </ul>
+        </div>
       </div>
-      <hr>
 
-      <p class="direitos-reservados">© 2026 Avastos. Todos os direitos reservados</p>
-      <p>Juntos por uma vida melhor.</p>
-
+      <div class="footer-inferior">
+        <p class="direitos-reservados">© 2026 Avastos. Todos os direitos reservados</p>
+        <p>Juntos por uma vida melhor.</p>
+      </div>
     </footer>
-    
   </body>
 </html>

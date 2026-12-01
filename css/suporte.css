@@ -1,0 +1,41 @@
+:root {
+    --cor-background: #050F0D;
+    --branco: #FFFFFF;
+    --ciano: #00F0FF;
+    --preto: #000000;
+    --cor-primaria: #051315;
+    --cor-secundaria: #072427;
+    --cor-background-footer: #030907;
+    --cor-cinza: #f2f5f45d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Plus Jakarta Sans;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+h2 {
+    font-size: 25px;
+}
+
+p {
+    font-size: 15px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
